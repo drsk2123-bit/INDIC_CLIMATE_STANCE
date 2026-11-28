@@ -1,0 +1,76 @@
+text,label,language,source,style,row_id
+आज का agenda: सूखा और transport policy.,None,hi,synthetic-llm,Code-mixed,439
+"sure, alarm snooze karne se marks badhenge 😂",None,hi,synthetic-llm,Sarcasm,153
+"ग्रीनहाउस गैसें is a serious issue, इसे चुनावी बहस से बाहर रखो।",Favour,hi,synthetic-llm,Code-mixed,150
+Library में बर्फबारी में कमी की reference book मिल सकती है?,None,hi,synthetic-llm,Code-mixed,190
+government ko pani ki kami ke liye paisa allocate karna chahiye,Favour,hi,synthetic-llm,Roman,42
+mujhe water crisis ki theory pe bilkul yakeen nahi,Against,hi,synthetic-llm,Roman,213
+sirf AC lagane se sea level rise ka solution nahi milega,Favour,hi,synthetic-llm,Roman,438
+"क्या खूब, ग्लेशियर पर poster बना और printer बंद!",None,hi,synthetic-llm,Sarcasm,106
+"क्या खूब, बेमौसम बारिश पर poster बना और printer बंद!",None,hi,synthetic-llm,Sarcasm,51
+कार्बन उत्सर्जन पर जिला कार्यालय में बैठक सोमवार को होगी।,None,hi,synthetic-llm,Devanagari,33
+"हर मानसून में घर उजड़ रहे हैं, आखिर कब तक आँखें बंद रखेंगे?",Favour,hi,synthetic-llm,Devanagari,47
+"हर साल हीटवेव को लेकर डर फैलाते हैं, ये सब सामान्य है।",Against,hi,synthetic-llm,Devanagari,274
+मीडिया की बदलता मौसम वाली कहानी पर मुझे भरोसा नहीं।,Against,hi,synthetic-llm,Devanagari,351
+"वाह, मौसम की अनिश्चितता के नाम पर एक और महँगा सम्मेलन! सब ढोंग है।",Against,hi,synthetic-llm,Sarcasm,434
+"वाह, हर मानसून में घर उजड़ रहे हैं और हम इसे तरक्की कह रहे हैं! उत्सर्जन घटाना पड़ेगा।",Favour,hi,synthetic-llm,Sarcasm,264
+"मौसम की अनिश्चितता की warning बस clickbait है, real risk नहीं।",Against,hi,synthetic-llm,Code-mixed,87
+"यह सिर्फ headline नहीं, ग्लोबल वार्मिंग livelihoods पर असर डाल रहा है।",Favour,hi,synthetic-llm,Code-mixed,328
+"great, har saal record toot raha hai; par haan meeting mein chai peene se sab thik hoga 🙄",Favour,hi,synthetic-llm,Sarcasm,167
+"वाह, समुद्र पहले से गर्म हो रहा है और हम इसे तरक्की कह रहे हैं! उत्सर्जन घटाना पड़ेगा।",Favour,hi,synthetic-llm,Sarcasm,147
+"यह सिर्फ headline नहीं, लू livelihoods पर असर डाल रहा है।",Favour,hi,synthetic-llm,Code-mixed,357
+"पुराने जमाने में भी जंगल की आग होता था, इसमें चिंता की क्या बात?",Against,hi,synthetic-llm,Devanagari,480
+पहाड़ों की बर्फ घट रही है। #ClimateAction अभी चाहिए।,Favour,hi,synthetic-llm,Code-mixed,25
+global warming brigade ko global warming ka naya bahana mil gaya 😂,Against,hi,synthetic-llm,Sarcasm,267
+"greenhouse gases natural cycle hai, human activity ka kuch lena dena nahi",Against,hi,synthetic-llm,Roman,261
+टैंकर के लिए लंबी कतार लगी है। बच्चों का भविष्य सुरक्षित रखने के लिए उत्सर्जन घटाओ।,Favour,hi,synthetic-llm,Devanagari,293
+"वाह, ग्लोबल वार्मिंग के नाम पर एक और महँगा सम्मेलन! सब ढोंग है।",Against,hi,synthetic-llm,Sarcasm,64
+Climate experts चक्रवात को बेवजह catastrophe बता रहे हैं।,Against,hi,synthetic-llm,Code-mixed,371
+government ko glacier melt ke liye paisa allocate karna chahiye,Favour,hi,synthetic-llm,Roman,41
+"वाह रे विकास, रात को भी राहत नहीं मिलती। अब तो जाग जाओ।",Favour,hi,synthetic-llm,Sarcasm,449
+"पहले लगता था सब ठीक है, मगर खेतों को सिंचाई नहीं मिल रही। अब चिंता होती है।",Favour,hi,synthetic-llm,Devanagari,305
+जलवायु परिवर्तन शब्द का अंग्रेजी अनुवाद क्या होता है?,None,hi,synthetic-llm,Devanagari,407
+Climate experts हीटवेव को बेवजह catastrophe बता रहे हैं।,Against,hi,synthetic-llm,Code-mixed,423
+बेमौसम बारिश पर फिर एक committee? असली कदम कब उठेंगे?,Favour,hi,synthetic-llm,Sarcasm,157
+"वाह, ग्रीनहाउस गैसें की पीपीटी फिर गायब! किसी के पास कॉपी है?",None,hi,synthetic-llm,Sarcasm,314
+"कोयले पर निर्भरता बढ़ रही है, लेकिन नेता बस फोटो खिंचवाएँगे; कार्रवाई जरूरी है।",Favour,hi,synthetic-llm,Sarcasm,244
+"bhai pani ki kami ki tension mat le, sab exaggerated hai",Against,hi,synthetic-llm,Roman,36
+"वाह, सूखा की पीपीटी फिर गायब! किसी के पास कॉपी है?",None,hi,synthetic-llm,Sarcasm,297
+"बर्फबारी में कमी की बात बढ़ा चढ़ाकर कही जाती है, मुझे कोई बड़ा खतरा नहीं लगता।",Against,hi,synthetic-llm,Devanagari,350
+"ठंड में कंबल ओढ़कर हीटवेव का ज्ञान सुन रहा हूँ, क्या मजाक है।",Against,hi,synthetic-llm,Sarcasm,459
+floods se duniya ko koi serious khatra nahi hai,Against,hi,synthetic-llm,Roman,50
+ye glacier melt ka drama band karo bhai,Against,hi,synthetic-llm,Roman,378
+जलवायु परिवर्तन पर panel discussion की recording upload हो गई।,None,hi,synthetic-llm,Code-mixed,307
+कार्बन उत्सर्जन dataset का column name क्या है?,None,hi,synthetic-llm,Code-mixed,105
+"वाह, जंगल की आग के webinar में mic फिर बंद था।",None,hi,synthetic-llm,Sarcasm,28
+Climate experts बेमौसम बारिश को बेवजह catastrophe बता रहे हैं।,Against,hi,synthetic-llm,Code-mixed,245
+"पहले लगता था सब ठीक है, मगर दोपहर में मजदूर बेहोश हो रहे हैं। अब चिंता होती है।",Favour,hi,synthetic-llm,Devanagari,117
+"यह सिर्फ headline नहीं, पानी की कमी livelihoods पर असर डाल रहा है।",Favour,hi,synthetic-llm,Code-mixed,30
+जंगल की आग वाला assignment भी आज ही? मेरी नींद गई!,None,hi,synthetic-llm,Sarcasm,143
+"पानी की कमी की warning बस clickbait है, real risk नहीं।",Against,hi,synthetic-llm,Code-mixed,330
+"पुराने जमाने में भी ग्लेशियर होता था, इसमें चिंता की क्या बात?",Against,hi,synthetic-llm,Devanagari,440
+Climate action के बिना ग्लोबल वार्मिंग से निपटना मुश्किल होगा।,Favour,hi,synthetic-llm,Code-mixed,96
+global warming brigade ko monsoon shift ka naya bahana mil gaya 😂,Against,hi,synthetic-llm,Sarcasm,158
+मीडिया की ग्लेशियर वाली कहानी पर मुझे भरोसा नहीं।,Against,hi,synthetic-llm,Devanagari,163
+कार्बन उत्सर्जन पर नोट्स भेजने वाला ग्रुप अब मौन व्रत पर है क्या?,None,hi,synthetic-llm,Sarcasm,111
+"yaar borewell bhi jawab de raha hai, badalte climate ko lightly mat lo!",Favour,hi,synthetic-llm,Roman,482
+heatwave session ka attendance lag gaya ya phir suspense hai?,None,hi,synthetic-llm,Sarcasm,465
+रविवार को पुस्तक मेला लगेगा।,None,hi,synthetic-llm,Devanagari,60
+"अरे वैश्विक तापमान आ गया, अब साँस लेना भी बंद कर दें क्या?",Against,hi,synthetic-llm,Sarcasm,313
+scientists ne bemousam barish ko lekar faltu panic banaya hai,Against,hi,synthetic-llm,Roman,301
+"sure, कार्बन उत्सर्जन अपने आप ठीक हो जाएगा ना? जागो और काम करो।",Favour,hi,synthetic-llm,Sarcasm,90
+kal heatwave par seminar kitne baje hai,None,hi,synthetic-llm,Roman,246
+monsoon shift ka hindi meaning kya hai,None,hi,synthetic-llm,Roman,235
+आज lunch में pasta है।,None,hi,synthetic-llm,Code-mixed,287
+kisano ka calendar bigad gaya. ye dekh kar samajh aaya ki problem real hai,Favour,hi,synthetic-llm,Roman,113
+snowfall kam pe interview record kiya gaya tha,None,hi,synthetic-llm,Roman,98
+yaar kal wali photo bhejna,None,hi,synthetic-llm,Roman,308
+"great, samundar garam ho raha hai; par haan meeting mein chai peene se sab thik hoga 🙄",Favour,hi,synthetic-llm,Sarcasm,68
+coastal ilakon mein nuksan badh gaya; ab aur wait nahi kar sakte,Favour,hi,synthetic-llm,Roman,430
+mere phone ki battery low hai,None,hi,synthetic-llm,Roman,228
+kisi ke paas heatwave article ka pdf hai?,None,hi,synthetic-llm,Roman,282
+मछुआरे अब समुद्र जाने से डरते हैं। #ClimateAction अभी चाहिए।,Favour,hi,synthetic-llm,Code-mixed,19
+कृपया invoice की PDF भेजिए।,None,hi,synthetic-llm,Code-mixed,414
+जलवायु परिवर्तन पर चर्चा करने के लिए तीन वक्ता बुलाए गए।,None,hi,synthetic-llm,Devanagari,487
+इस ग्लेशियर narrative से politicians फायदा उठा रहे हैं।,Against,hi,synthetic-llm,Code-mixed,433
+"glacier melt = नया scam, climate gurus ko trophy do 🏆",Against,hi,synthetic-llm,Sarcasm,365

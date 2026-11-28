@@ -1,0 +1,7 @@
+{
+  "measurement": "standalone predictor process, not gunicorn server",
+  "rss_before_bytes": 103137280,
+  "rss_after_bytes": 179081216,
+  "load_seconds": 0.9525137729999642,
+  "preview": false
+}

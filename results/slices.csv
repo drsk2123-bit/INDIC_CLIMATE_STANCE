@@ -1,0 +1,12 @@
+slice,n,macro_f1,reliability
+negation,32,0.7457142857142857,descriptive
+code_mixed,28,1.0,descriptive
+short_<=8_words,76,0.6706280193236714,descriptive
+long_>8_words,74,0.8929251700680272,descriptive
+language:bn,75,0.2945681630729351,descriptive
+language:hi,75,0.9465464309018752,descriptive
+style:unspecified,75,0.2945681630729351,descriptive
+style:Code-mixed,21,1.0,descriptive
+style:Sarcasm,16,1.0,descriptive
+style:Devanagari,18,0.8243589743589744,descriptive
+style:Roman,20,0.9440559440559441,descriptive

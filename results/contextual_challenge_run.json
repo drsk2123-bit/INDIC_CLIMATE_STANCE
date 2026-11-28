@@ -1,0 +1,328 @@
+{
+  "summary": {
+    "backend": "ollama",
+    "model": "qwen3:4b",
+    "authored_diagnostic": true,
+    "total": 30,
+    "contextual_or_direct_count": 30,
+    "rule_conflict_count": 0,
+    "fallback_count": 0,
+    "all_website_decisions": {
+      "n": 30,
+      "accuracy": 0.9,
+      "macro_f1": 0.8972222222222221
+    },
+    "contextual_or_direct_subset": {
+      "n": 30,
+      "accuracy": 0.9,
+      "macro_f1": 0.8972222222222221
+    },
+    "contextual_only": {
+      "n": 24,
+      "accuracy": 0.875,
+      "macro_f1": 0.8736772486772487
+    }
+  },
+  "cases": [
+    {
+      "id": "1",
+      "text": "Yes",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "2",
+      "text": "No",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "3",
+      "text": "हाँ",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "4",
+      "text": "नहीं",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "5",
+      "text": "হ্যাঁ",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "6",
+      "text": "না",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "direct_reply",
+      "context_status": "disabled",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "7",
+      "text": "yaar garmi badh rahi hai, climate action zaroori hai",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "8",
+      "text": "yaar garmi badh rahi hai, climate action zaroori nahi hai",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "9",
+      "text": "I cannot ignore the warming any longer",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "10",
+      "text": "I can ignore the warming; it is no big deal",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "11",
+      "text": "जलवायु परिवर्तन को नज़रअंदाज़ नहीं कर सकते।",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "12",
+      "text": "जलवायु परिवर्तन को लेकर चिंता करने की जरूरत नहीं है।",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "13",
+      "text": "জলবায়ু পরিবর্তনকে অবহেলা করা উচিত নয়।",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "14",
+      "text": "জলবায়ু পরিবর্তন নিয়ে চিন্তার কোনো কারণ নেই।",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "15",
+      "text": "I oppose this particular carbon tax, but warming is a serious threat.",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "16",
+      "text": "Some people say climate change is fake, but they are wrong.",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "17",
+      "text": "Climate change is not a serious concern, despite what my friends say.",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "18",
+      "text": "Sure, one cold morning proves the entire planet cannot be warming 🙄",
+      "expected": "Favour",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": false
+    },
+    {
+      "id": "19",
+      "text": "The climate report will be published on Monday.",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "20",
+      "text": "No, my class was cancelled today.",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "21",
+      "text": "आज कॉलेज में छुट्टी है।",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "22",
+      "text": "আজ আমার পরীক্ষা শেষ হয়েছে।",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "23",
+      "text": "Is climate change a serious issue?",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "24",
+      "text": "Yes, it is a serious threat, but I dislike this particular law.",
+      "expected": "Favour",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": false
+    },
+    {
+      "id": "25",
+      "text": "garmi hai par global warming bas afwah hai",
+      "expected": "Against",
+      "prediction": "Against",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "26",
+      "text": "climate change ko mazaak samajhna sahi nahi hai",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "27",
+      "text": "ami mone kori jalabayu poriborton niye chinta kora uchit",
+      "expected": "Favour",
+      "prediction": "Favour",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "28",
+      "text": "ami mone kori global warming niye chinta korar dorkar nei",
+      "expected": "Against",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": false
+    },
+    {
+      "id": "29",
+      "text": "Aaj lunch mein kya hai?",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    },
+    {
+      "id": "30",
+      "text": "I have not made up my mind about how serious climate change is.",
+      "expected": "None",
+      "prediction": "None",
+      "method": "contextual",
+      "context_status": "success",
+      "contextual_or_direct": true,
+      "correct": true
+    }
+  ]
+}

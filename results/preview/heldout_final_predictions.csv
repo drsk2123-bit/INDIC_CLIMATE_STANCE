@@ -1,0 +1,76 @@
+row_id,fold,text,label,language,style,prediction,p_Against,p_Favour,p_None
+332,test,heat stress ke naam pe tax vasooli karni hai inko,Against,hi,Roman,Against,0.5121846436936305,0.20947156788370436,0.27834378842266516
+171,test,"ग्लेशियर is a serious issue, इसे चुनावी बहस से बाहर रखो।",Favour,hi,Code-mixed,Favour,0.1388574569625074,0.721853249894783,0.13928929314270966
+441,test,दीवाली की छुट्टियों की सूची कब आएगी?,None,hi,Devanagari,None,0.30742898207533526,0.2285084213630785,0.4640625965615863
+339,test,"bhai pani ki kami koi joke nahi, plan banana padega",Favour,hi,Roman,Favour,0.1688444827590443,0.7403686818901414,0.09078683535081447
+303,test,"तटीय गाँव पीछे हट रहे हैं, adaptation budget अब जरूरी है।",Favour,hi,Code-mixed,Favour,0.09402720872568676,0.7964820859977505,0.10949070527656285
+285,test,shaam ko gym chalega kya,None,hi,Roman,None,0.229039026461078,0.30708358119492457,0.4638773923439974
+277,test,bemousam barish se duniya ko koi serious khatra nahi hai,Against,hi,Roman,Against,0.7945143654250679,0.10911315298715951,0.09637248158777258
+364,test,mujhe forest fires ki theory pe bilkul yakeen nahi,Against,hi,Roman,Against,0.7889727975599968,0.10202567143896397,0.10900153100103914
+6,test,आज तो autocorrect ने नया उपन्यास लिख दिया।,None,hi,Sarcasm,None,0.14536688905420223,0.15392304892648384,0.700710062019314
+294,test,"हाँ हाँ, ग्लोबल वार्मिंग सुनकर पृथ्वी आज शाम ही खत्म हो जाएगी!",Against,hi,Sarcasm,Against,0.7335772320307709,0.10359505456954368,0.16282771339968563
+472,test,आज meeting का time change हुआ है।,None,hi,Code-mixed,None,0.13713804533496832,0.15788862861472194,0.7049733260503098
+210,test,"sure, ग्लोबल वार्मिंग अपने आप ठीक हो जाएगा ना? जागो और काम करो।",Favour,hi,Sarcasm,Favour,0.10865634418579309,0.7311659257030764,0.16017773011113054
+120,test,चक्रवात पर फिर एक committee? असली कदम कब उठेंगे?,Favour,hi,Sarcasm,Favour,0.12030284434406617,0.7274175406692761,0.15227961498665776
+9,test,"वाह, रात को भी राहत नहीं मिलती और हम इसे तरक्की कह रहे हैं! उत्सर्जन घटाना पड़ेगा।",Favour,hi,Sarcasm,Favour,0.06488584389999869,0.8693644744409113,0.06574968165909005
+484,test,heat stress wale lecture ka link bhej do,None,hi,Roman,None,0.13881852810079776,0.15567268059056033,0.705508791308642
+115,test,मैं नहीं मानता कि इंसान ग्लेशियर का कारण है।,Against,hi,Devanagari,Against,0.6939464664229424,0.12872763071141297,0.17732590286564467
+329,test,coal par dependence badh rahi hai. ye dekh kar samajh aaya ki problem real hai,Favour,hi,Roman,Favour,0.10801976705206136,0.7371799237635237,0.15480030918441492
+165,test,glacier melt ke naam pe tax vasooli karni hai inko,Against,hi,Roman,Against,0.5560438672889275,0.1737932394291101,0.27016289328196247
+239,test,greenhouse gases ke naam pe tax vasooli karni hai inko,Against,hi,Roman,Against,0.5399504106854116,0.19679508400508855,0.26325450530949984
+85,test,आज बस स्टैंड पर टिकट लेने की लंबी कतार थी।,None,hi,Devanagari,None,0.24097714926286887,0.261645410022832,0.497377440714299
+347,test,aaj cricket ka score kya hai,None,hi,Roman,None,0.1442489341281416,0.12057125712206941,0.735179808749789
+373,test,बर्फबारी में कमी पर चर्चा करने के लिए तीन वक्ता बुलाए गए।,None,hi,Devanagari,None,0.17236484898906457,0.19286021158685548,0.6347749394240799
+495,test,dopahar mein mazdoor behosh ho rahe hain; ab aur wait nahi kar sakte,Favour,hi,Roman,Favour,0.09222410029518464,0.7757609808649061,0.13201491883990926
+461,test,Climate experts कार्बन उत्सर्जन को बेवजह catastrophe बता रहे हैं।,Against,hi,Code-mixed,Against,0.7895368914853138,0.12560825798931738,0.08485485052536879
+316,test,तटीय गाँव पीछे हट रहे हैं। बच्चों का भविष्य सुरक्षित रखने के लिए उत्सर्जन घटाओ।,Favour,hi,Devanagari,Favour,0.06414802851326121,0.855427514808311,0.08042445667842774
+79,test,"energy system badalna hoga, ab bhi bolega sab normal hai?",Favour,hi,Roman,Favour,0.12419605154877775,0.714783320476889,0.16102062797433328
+265,test,"समुद्र पहले से गर्म हो रहा है, लेकिन नेता बस फोटो खिंचवाएँगे; कार्रवाई जरूरी है।",Favour,hi,Sarcasm,Favour,0.07576829188826498,0.8645602405254798,0.05967146758625515
+138,test,आज पानी की कमी से जुड़ी रिपोर्ट का दूसरा भाग प्रकाशित हुआ।,None,hi,Devanagari,None,0.07228816182912862,0.06379302333583176,0.8639188148350396
+324,test,"वाह, अब जंगल की आग भी मेरी बाइक की वजह से होगा 😂",Against,hi,Sarcasm,Against,0.7434846539712661,0.0944294293298495,0.1620859166988844
+346,test,"यह सिर्फ headline नहीं, सूखा livelihoods पर असर डाल रहा है।",Favour,hi,Code-mixed,Favour,0.08590145559208924,0.83491586778026,0.0791826766276507
+151,test,"पुराने जमाने में भी लू होता था, इसमें चिंता की क्या बात?",Against,hi,Devanagari,Against,0.6527856253938408,0.11906275020673786,0.22815162439942133
+234,test,sirf AC lagane se glacier melt ka solution nahi milega,Favour,hi,Roman,Favour,0.11516802838280113,0.7484542993083771,0.13637767230882178
+403,test,"snowfall kam = नया scam, climate gurus ko trophy do 🏆",Against,hi,Sarcasm,Against,0.7774220507620143,0.08975387806774286,0.13282407117024284
+271,test,"क्या खूब, वैश्विक तापमान पर poster बना और printer बंद!",None,hi,Sarcasm,None,0.13667827585080247,0.08618635369556313,0.7771353704536343
+388,test,समुद्र पहले से गर्म हो रहा है; इसे सामान्य मौसम कहकर नहीं टाल सकते।,Favour,hi,Devanagari,Favour,0.07405704695810304,0.8878611295572922,0.03808182348460465
+17,test,पानी की कमी report का cover page update कर दिया।,None,hi,Code-mixed,None,0.13627550197947244,0.09764752484977635,0.7660769731707513
+386,test,मीडिया की गर्मी वाली कहानी पर मुझे भरोसा नहीं।,Against,hi,Devanagari,Against,0.9037757682938633,0.04198508194347067,0.054239149762666056
+174,test,kisi ke paas pani ki kami article ka pdf hai?,None,hi,Roman,None,0.19758563210466737,0.14651981914316872,0.6558945487521638
+363,test,Climate action के बिना कार्बन उत्सर्जन से निपटना मुश्किल होगा।,Favour,hi,Code-mixed,Favour,0.03844379381665473,0.9082606947456118,0.053295511437733416
+379,test,"वाह, तटीय गाँव पीछे हट रहे हैं और हम इसे तरक्की कह रहे हैं! उत्सर्जन घटाना पड़ेगा।",Favour,hi,Sarcasm,Favour,0.05102303383757392,0.8861754322579036,0.06280153390452252
+485,test,"हर साल कार्बन उत्सर्जन को लेकर डर फैलाते हैं, ये सब सामान्य है।",Against,hi,Devanagari,Against,0.7298423801735484,0.17212912853413112,0.09802849129232057
+432,test,बर्फबारी में कमी पर फिर एक committee? असली कदम कब उठेंगे?,Favour,hi,Sarcasm,Favour,0.11948329655255627,0.6996747415167266,0.18084196193071728
+478,test,"glacier melt natural cycle hai, human activity ka kuch lena dena nahi",Against,hi,Roman,Against,0.5575158838144767,0.19625235634759225,0.246231759837931
+164,test,ग्रीनहाउस गैसें पर panel discussion की recording upload हो गई।,None,hi,Code-mixed,None,0.06835720289609362,0.0832361748718124,0.848406622232094
+114,test,जलवायु परिवर्तन dataset का column name क्या है?,None,hi,Code-mixed,None,0.09862266831199898,0.0672304691369529,0.8341468625510482
+381,test,बदलता मौसम पर प्रोजेक्ट जमा करने की अंतिम तारीख बताओ।,None,hi,Devanagari,Against,0.385361994645303,0.24052973461927996,0.374108270735417
+72,test,मछुआरे अब समुद्र जाने से डरते हैं; अब disaster preparedness पर focus करो।,Favour,hi,Code-mixed,Favour,0.0747899797516253,0.8377921038492081,0.08741791639916671
+159,test,आम के पेड़ों पर समय से पहले फूल आए। #ClimateAction अभी चाहिए।,Favour,hi,Code-mixed,Favour,0.06901561052154154,0.8124707403728789,0.1185136491055795
+73,test,सूखा को ignore करना public health के लिए खतरनाक है।,Favour,hi,Code-mixed,Favour,0.23887968670664372,0.4800495739709847,0.28107073932237164
+194,test,kal water crisis par seminar kitne baje hai,None,hi,Roman,None,0.1553601686436524,0.11914635282991665,0.725493478526431
+312,test,"हाँ हाँ, हीटवेव सुनकर पृथ्वी आज शाम ही खत्म हो जाएगी!",Against,hi,Sarcasm,Against,0.7620537179216591,0.09561929464054196,0.14232698743779898
+52,test,आज वैश्विक तापमान से जुड़ी रिपोर्ट का दूसरा भाग प्रकाशित हुआ।,None,hi,Devanagari,None,0.09613487742526242,0.07660814428472752,0.82725697829001
+455,test,scientists ne heatwave ko lekar faltu panic banaya hai,Against,hi,Roman,Against,0.7574832902434993,0.09040018420897766,0.15211652554752314
+283,test,"sure, ग्रीनहाउस गैसें अपने आप ठीक हो जाएगा ना? जागो और काम करो।",Favour,hi,Sarcasm,Favour,0.09177189071831848,0.741762876518522,0.16646523276315944
+320,test,"वाह, हीटवेव के नाम पर एक और महँगा सम्मेलन! सब ढोंग है।",Against,hi,Sarcasm,Against,0.8155401608322947,0.08047640158158534,0.10398343758611979
+279,test,"ठंड में कंबल ओढ़कर ग्रीनहाउस गैसें का ज्ञान सुन रहा हूँ, क्या मजाक है।",Against,hi,Sarcasm,Against,0.5857301495721755,0.14988919381085508,0.26438065661696947
+401,test,"हाँ हाँ, जलवायु परिवर्तन सुनकर पृथ्वी आज शाम ही खत्म हो जाएगी!",Against,hi,Sarcasm,Against,0.7402750668173731,0.10283678628048482,0.15688814690214206
+80,test,kal snowfall kam par seminar kitne baje hai,None,hi,Roman,None,0.10196775119189286,0.10229437232011532,0.7957378764879919
+349,test,आज का agenda: जल संकट और transport policy.,None,hi,Code-mixed,None,0.06694244313773523,0.05622408943271835,0.8768334674295464
+336,test,दोपहर में मजदूर बेहोश हो रहे हैं। बच्चों का भविष्य सुरक्षित रखने के लिए उत्सर्जन घटाओ।,Favour,hi,Devanagari,Favour,0.075589403472594,0.8221317773090353,0.10227881921837066
+456,test,दोपहर में मजदूर बेहोश हो रहे हैं। #ClimateAction अभी चाहिए।,Favour,hi,Code-mixed,Favour,0.09921100195317552,0.800132021550014,0.10065697649681046
+368,test,government ko rising temperatures ke liye paisa allocate karna chahiye,Favour,hi,Roman,Favour,0.07198184224172113,0.8335340130732487,0.09448414468503019
+142,test,"रात को भी राहत नहीं मिलती, आखिर कब तक आँखें बंद रखेंगे?",Favour,hi,Devanagari,Favour,0.08090280875069591,0.8132299202681851,0.10586727098111917
+443,test,monsoon shift ka assignment kab submit karna hai?,None,hi,Roman,None,0.0646419776289502,0.09114187123027084,0.844216151140779
+67,test,"बर्फबारी में कमी से दुनिया खत्म होने वाली नहीं, बेकार की बहस है।",Against,hi,Devanagari,Against,0.7188711581518326,0.13785921045028734,0.14326963139788013
+5,test,Carbon tax के लिए जंगल की आग का डर दिखाया जा रहा है।,Against,hi,Code-mixed,Against,0.8301267449882277,0.08712394503375123,0.08274930997802116
+57,test,आज लू से जुड़ी रिपोर्ट का दूसरा भाग प्रकाशित हुआ।,None,hi,Devanagari,None,0.04596507191309906,0.06192338188346292,0.8921115462034379
+45,test,"हर साल जल संकट को लेकर डर फैलाते हैं, ये सब सामान्य है।",Against,hi,Devanagari,Against,0.8033499699795877,0.11605165829300595,0.08059837172740629
+148,test,Library में वैश्विक तापमान की reference book मिल सकती है?,None,hi,Code-mixed,None,0.09648076877188404,0.06986096790704183,0.8336582633210741
+263,test,ग्रीनहाउस गैसें शब्द का अंग्रेजी अनुवाद क्या होता है?,None,hi,Devanagari,None,0.0599018773602273,0.054636668656685504,0.8854614539830872
+189,test,मौसम की अनिश्चितता पर फिर डर बेचने की दुकान खुल गई क्या?,Against,hi,Sarcasm,Against,0.6991404695038397,0.1200032931295396,0.18085623736662063
+110,test,"great, wifi phir down hai 😂",None,hi,Sarcasm,None,0.18509920105994548,0.17224205708039186,0.6426587418596627
+473,test,बच्चों के लिए चित्रकला की कक्षा है।,None,hi,Devanagari,Favour,0.277315999370036,0.42778875393348215,0.29489524669648187
+65,test,"अरे कार्बन उत्सर्जन आ गया, अब साँस लेना भी बंद कर दें क्या?",Against,hi,Sarcasm,Against,0.7060569032506835,0.14606947347008406,0.14787362327923242
+233,test,"पुराने जमाने में भी जलवायु परिवर्तन होता था, इसमें चिंता की क्या बात?",Against,hi,Devanagari,Against,0.6737371072055605,0.11219169692631388,0.2140711958681256

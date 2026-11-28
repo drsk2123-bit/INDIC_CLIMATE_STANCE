@@ -1,0 +1,31 @@
+id,text,expected
+1,Yes,Favour
+2,No,Against
+3,हाँ,Favour
+4,नहीं,Against
+5,হ্যাঁ,Favour
+6,না,Against
+7,"yaar garmi badh rahi hai, climate action zaroori hai",Favour
+8,"yaar garmi badh rahi hai, climate action zaroori nahi hai",Against
+9,I cannot ignore the warming any longer,Favour
+10,I can ignore the warming; it is no big deal,Against
+11,जलवायु परिवर्तन को नज़रअंदाज़ नहीं कर सकते।,Favour
+12,जलवायु परिवर्तन को लेकर चिंता करने की जरूरत नहीं है।,Against
+13,জলবায়ু পরিবর্তনকে অবহেলা করা উচিত নয়।,Favour
+14,জলবায়ু পরিবর্তন নিয়ে চিন্তার কোনো কারণ নেই।,Against
+15,"I oppose this particular carbon tax, but warming is a serious threat.",Favour
+16,"Some people say climate change is fake, but they are wrong.",Favour
+17,"Climate change is not a serious concern, despite what my friends say.",Against
+18,"Sure, one cold morning proves the entire planet cannot be warming 🙄",Favour
+19,The climate report will be published on Monday.,None
+20,"No, my class was cancelled today.",None
+21,आज कॉलेज में छुट्टी है।,None
+22,আজ আমার পরীক্ষা শেষ হয়েছে।,None
+23,Is climate change a serious issue?,None
+24,"Yes, it is a serious threat, but I dislike this particular law.",Favour
+25,garmi hai par global warming bas afwah hai,Against
+26,climate change ko mazaak samajhna sahi nahi hai,Favour
+27,ami mone kori jalabayu poriborton niye chinta kora uchit,Favour
+28,ami mone kori global warming niye chinta korar dorkar nei,Against
+29,Aaj lunch mein kya hai?,None
+30,I have not made up my mind about how serious climate change is.,None

@@ -1,0 +1,5 @@
+experiment,model,features,imbalance_handling,protocol,macro_f1_mean,macro_f1_std,n_folds_or_seeds,accuracy,f1_Against,f1_Favour,f1_None,macro_f1_hi,macro_f1_bn
+native_none,Logistic Regression,TF-IDF native,none,development 5-fold CV,0.960036681512088,0.0178118451240156,5,0.96,0.9480292874639964,0.9763152749909964,0.9557654820812715,0.960036681512088,
+native_class_weight,Logistic Regression,TF-IDF native,class_weight,development 5-fold CV,0.960036681512088,0.0178118451240156,5,0.96,0.9480292874639964,0.9763152749909964,0.9557654820812715,0.960036681512088,
+native_smote,Logistic Regression,TF-IDF native,smote,development 5-fold CV,0.960036681512088,0.0178118451240156,5,0.96,0.9480292874639964,0.9763152749909964,0.9557654820812715,0.960036681512088,
+heldout_final,Logistic Regression,TF-IDF native,class_weight,held-out test,0.9730392156862745,0.0,1,0.9733333333333334,0.9803921568627451,0.9803921568627451,0.9583333333333334,0.9730392156862745,

@@ -1,0 +1,6 @@
+{
+  "measurement": "Python process after joblib load and prediction; not Flask server",
+  "rss_before_bytes": 102780928,
+  "rss_after_bytes": 168419328,
+  "load_seconds": 0.9907319470000289
+}

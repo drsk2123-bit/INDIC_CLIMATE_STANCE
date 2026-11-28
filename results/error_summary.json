@@ -1,0 +1,26 @@
+{
+  "test_rows": 150,
+  "errors": 29,
+  "pairs": [
+    {
+      "actual": "None",
+      "predicted": "Favour",
+      "n": 21
+    },
+    {
+      "actual": "Against",
+      "predicted": "Favour",
+      "n": 4
+    },
+    {
+      "actual": "Favour",
+      "predicted": "None",
+      "n": 3
+    },
+    {
+      "actual": "Favour",
+      "predicted": "Against",
+      "n": 1
+    }
+  ]
+}

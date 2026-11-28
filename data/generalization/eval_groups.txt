@@ -1,0 +1,75 @@
+[hi|Favour]
+हर साल लू पहले से ज्यादा खतरनाक होती जा रही है, इसे रोकना होगा।
+अगर उत्सर्जन ऐसे ही बढ़ता रहा तो हमारे पास रहने लायक जगह नहीं बचेगी।
+यह कहना गलत है कि जलवायु परिवर्तन से कोई नुकसान नहीं होगा।
+बेमौसम बारिश से परेशान किसानों के लिए अब ठोस कदम चाहिए।
+[hi|Against]
+सर्दी तो अभी भी पड़ती है, ये धरती गर्म होने की बातें सिर्फ अफवाह हैं।
+जलवायु पर करोड़ों खर्च करना बेकार है, कोई खतरा ही नहीं है।
+मुझे तापमान में बदलाव से कोई चिंता नहीं, ये प्रकृति का सामान्य चक्र है।
+उत्सर्जन घटाने की मुहिम सिर्फ लोगों पर नियंत्रण करने का बहाना है।
+[hi|None]
+मैं कल दोस्त के साथ फिल्म देखने जाऊंगा।
+इस खबर में जलवायु परिवर्तन पर एक शोधपत्र का उल्लेख है।
+आज रात का खाना तैयार है।
+क्या तुम बता सकते हो ग्रीनहाउस गैसें कौन सी हैं?
+[bn|Favour]
+অস্বাভাবিক গরমে শ্রমিকদের জীবন ঝুঁকিতে, জলবায়ু নিয়ে দ্রুত পদক্ষেপ চাই।
+জলবায়ু পরিবর্তনের ক্ষতি নেই বলাটা ভুল।
+আরও বেশি গাছ লাগাতে হবে এবং কয়লার ব্যবহার বন্ধ করতে হবে।
+বাড়িঘর ডুবে যাওয়ার আগেই উপকূলবাসীকে রক্ষার উদ্যোগ নিন।
+[bn|Against]
+তাপমাত্রা নিয়ে এই ভয় দেখানো আসলে ব্যবসা।
+জলবায়ুর জন্য এত টাকা খরচ করা অর্থহীন, কোনো বিপদ নেই।
+মানুষের কাজের সঙ্গে উষ্ণায়নের কোনো সম্পর্ক নেই।
+শীত তো বেশ ভালোই পড়েছে, গ্লোবাল ওয়ার্মিং সব গুজব।
+[bn|None]
+আগামী শুক্রবার বন্ধুর বিয়ে।
+জলবায়ু গবেষণার একটি প্রতিবেদন প্রকাশিত হয়েছে।
+আজ রাতের খাবার প্রস্তুত।
+গ্রিনহাউস গ্যাস বলতে কী বোঝায়?
+[roman_hi|Favour]
+har saal heatwave aur khatarnak ho rahi hai, kuch karo
+climate change ko fake bolna bilkul galat hai
+emissions abhi control nahi kiye toh future barbaad
+be mausam barish se farmers ko bachane ke liye action chahiye
+[roman_hi|Against]
+climate ke naam pe bas tax vasoolne ka bahana hai
+thand toh pad rahi hai, warming ki news sab afwah hai
+carbon ka climate se koi lena dena nahi
+koi danger nahi hai, bas natural cycle chal raha hai
+[roman_hi|None]
+kal dost ki shaadi mein ja raha hu
+climate report publish hui hai aaj
+bhai dinner order kar le
+greenhouse gas kya hoti hai explain karo
+[roman_bn|Favour]
+proti bochor gorom aro bipodjonok hocche, action chai
+climate change fake bola thik na
+carbon ekhoni na komale bhobisshot noshto
+chashider bachate jalabayu niye kaj kora dorkar
+[roman_bn|Against]
+climate niye tax newar bahana chara kichu na
+sheet poreche, warming er khobor shob gujob
+carbon er sathe jalabayur kono somporko nei
+eta natural cycle, kono bipod nei
+[roman_bn|None]
+kal bondhur biye ache
+aj climate research report ber hoyeche
+raat er khabar order koro
+greenhouse gas ki bujhiye dao
+[en|Favour]
+We should protect outdoor workers from worsening heat by tackling climate change.
+Dismissing the climate threat is dangerously shortsighted.
+If we keep burning coal at this rate, future generations will suffer.
+Farmers need real support as rainfall patterns shift.
+[en|Against]
+The whole climate agenda is an excuse to collect taxes.
+There is no climate disaster coming, it is just a natural cycle.
+Snow this morning proves the warming panic is nonsense.
+Humans have nothing to do with changes in the climate.
+[en|None]
+My friend is getting married next week.
+A new report about climate change was published today.
+Please order dinner for us.
+Could you explain what greenhouse gases are?

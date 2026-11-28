@@ -1,0 +1,61 @@
+text,label,language,source
+"हर साल लू पहले से ज्यादा खतरनाक होती जा रही है, इसे रोकना होगा।",Favour,hi,synthetic-llm
+अगर उत्सर्जन ऐसे ही बढ़ता रहा तो हमारे पास रहने लायक जगह नहीं बचेगी।,Favour,hi,synthetic-llm
+यह कहना गलत है कि जलवायु परिवर्तन से कोई नुकसान नहीं होगा।,Favour,hi,synthetic-llm
+बेमौसम बारिश से परेशान किसानों के लिए अब ठोस कदम चाहिए।,Favour,hi,synthetic-llm
+"सर्दी तो अभी भी पड़ती है, ये धरती गर्म होने की बातें सिर्फ अफवाह हैं।",Against,hi,synthetic-llm
+"जलवायु पर करोड़ों खर्च करना बेकार है, कोई खतरा ही नहीं है।",Against,hi,synthetic-llm
+"मुझे तापमान में बदलाव से कोई चिंता नहीं, ये प्रकृति का सामान्य चक्र है।",Against,hi,synthetic-llm
+उत्सर्जन घटाने की मुहिम सिर्फ लोगों पर नियंत्रण करने का बहाना है।,Against,hi,synthetic-llm
+मैं कल दोस्त के साथ फिल्म देखने जाऊंगा।,None,hi,synthetic-llm
+इस खबर में जलवायु परिवर्तन पर एक शोधपत्र का उल्लेख है।,None,hi,synthetic-llm
+आज रात का खाना तैयार है।,None,hi,synthetic-llm
+क्या तुम बता सकते हो ग्रीनहाउस गैसें कौन सी हैं?,None,hi,synthetic-llm
+"অস্বাভাবিক গরমে শ্রমিকদের জীবন ঝুঁকিতে, জলবায়ু নিয়ে দ্রুত পদক্ষেপ চাই।",Favour,bn,synthetic-llm
+জলবায়ু পরিবর্তনের ক্ষতি নেই বলাটা ভুল।,Favour,bn,synthetic-llm
+আরও বেশি গাছ লাগাতে হবে এবং কয়লার ব্যবহার বন্ধ করতে হবে।,Favour,bn,synthetic-llm
+বাড়িঘর ডুবে যাওয়ার আগেই উপকূলবাসীকে রক্ষার উদ্যোগ নিন।,Favour,bn,synthetic-llm
+তাপমাত্রা নিয়ে এই ভয় দেখানো আসলে ব্যবসা।,Against,bn,synthetic-llm
+"জলবায়ুর জন্য এত টাকা খরচ করা অর্থহীন, কোনো বিপদ নেই।",Against,bn,synthetic-llm
+মানুষের কাজের সঙ্গে উষ্ণায়নের কোনো সম্পর্ক নেই।,Against,bn,synthetic-llm
+"শীত তো বেশ ভালোই পড়েছে, গ্লোবাল ওয়ার্মিং সব গুজব।",Against,bn,synthetic-llm
+আগামী শুক্রবার বন্ধুর বিয়ে।,None,bn,synthetic-llm
+জলবায়ু গবেষণার একটি প্রতিবেদন প্রকাশিত হয়েছে।,None,bn,synthetic-llm
+আজ রাতের খাবার প্রস্তুত।,None,bn,synthetic-llm
+গ্রিনহাউস গ্যাস বলতে কী বোঝায়?,None,bn,synthetic-llm
+"har saal heatwave aur khatarnak ho rahi hai, kuch karo",Favour,roman_hi,synthetic-llm
+climate change ko fake bolna bilkul galat hai,Favour,roman_hi,synthetic-llm
+emissions abhi control nahi kiye toh future barbaad,Favour,roman_hi,synthetic-llm
+be mausam barish se farmers ko bachane ke liye action chahiye,Favour,roman_hi,synthetic-llm
+climate ke naam pe bas tax vasoolne ka bahana hai,Against,roman_hi,synthetic-llm
+"thand toh pad rahi hai, warming ki news sab afwah hai",Against,roman_hi,synthetic-llm
+carbon ka climate se koi lena dena nahi,Against,roman_hi,synthetic-llm
+"koi danger nahi hai, bas natural cycle chal raha hai",Against,roman_hi,synthetic-llm
+kal dost ki shaadi mein ja raha hu,None,roman_hi,synthetic-llm
+climate report publish hui hai aaj,None,roman_hi,synthetic-llm
+bhai dinner order kar le,None,roman_hi,synthetic-llm
+greenhouse gas kya hoti hai explain karo,None,roman_hi,synthetic-llm
+"proti bochor gorom aro bipodjonok hocche, action chai",Favour,roman_bn,synthetic-llm
+climate change fake bola thik na,Favour,roman_bn,synthetic-llm
+carbon ekhoni na komale bhobisshot noshto,Favour,roman_bn,synthetic-llm
+chashider bachate jalabayu niye kaj kora dorkar,Favour,roman_bn,synthetic-llm
+climate niye tax newar bahana chara kichu na,Against,roman_bn,synthetic-llm
+"sheet poreche, warming er khobor shob gujob",Against,roman_bn,synthetic-llm
+carbon er sathe jalabayur kono somporko nei,Against,roman_bn,synthetic-llm
+"eta natural cycle, kono bipod nei",Against,roman_bn,synthetic-llm
+kal bondhur biye ache,None,roman_bn,synthetic-llm
+aj climate research report ber hoyeche,None,roman_bn,synthetic-llm
+raat er khabar order koro,None,roman_bn,synthetic-llm
+greenhouse gas ki bujhiye dao,None,roman_bn,synthetic-llm
+We should protect outdoor workers from worsening heat by tackling climate change.,Favour,en,synthetic-llm
+Dismissing the climate threat is dangerously shortsighted.,Favour,en,synthetic-llm
+"If we keep burning coal at this rate, future generations will suffer.",Favour,en,synthetic-llm
+Farmers need real support as rainfall patterns shift.,Favour,en,synthetic-llm
+The whole climate agenda is an excuse to collect taxes.,Against,en,synthetic-llm
+"There is no climate disaster coming, it is just a natural cycle.",Against,en,synthetic-llm
+Snow this morning proves the warming panic is nonsense.,Against,en,synthetic-llm
+Humans have nothing to do with changes in the climate.,Against,en,synthetic-llm
+My friend is getting married next week.,None,en,synthetic-llm
+A new report about climate change was published today.,None,en,synthetic-llm
+Please order dinner for us.,None,en,synthetic-llm
+Could you explain what greenhouse gases are?,None,en,synthetic-llm

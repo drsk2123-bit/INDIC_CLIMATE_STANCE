@@ -1,0 +1,262 @@
+{
+  "scope": "Bilingual",
+  "total": 1000,
+  "language": {
+    "bn": 500,
+    "hi": 500
+  },
+  "source": {
+    "dhoroni": 500,
+    "synthetic-llm": 500
+  },
+  "style": {
+    "": 500,
+    "Devanagari": 126,
+    "Code-mixed": 126,
+    "Roman": 126,
+    "Sarcasm": 122
+  },
+  "classes": {
+    "Favour": 512,
+    "None": 291,
+    "Against": 197
+  },
+  "language_classes": {
+    "bn": {
+      "Against": 30,
+      "Favour": 345,
+      "None": 125
+    },
+    "hi": {
+      "Against": 167,
+      "Favour": 167,
+      "None": 166
+    }
+  },
+  "smote_train_counts": {
+    "before": {
+      "Against": 139,
+      "Favour": 358,
+      "None": 203
+    },
+    "after": {
+      "Against": 358,
+      "Favour": 358,
+      "None": 358
+    }
+  },
+  "duplicates": 0,
+  "missing_text": 0,
+  "by_language": {
+    "bn": {
+      "rows": 500,
+      "mean_words": 6.756,
+      "mean_chars": 46.33,
+      "vocabulary": 1979,
+      "mean_latin_letter_share": 0.0008242424242424243,
+      "latin_share_over_20_percent": 0.002,
+      "mixed_native_and_latin_share": 0.004,
+      "emoji_share": 0.0,
+      "hashtag_share": 0.0
+    },
+    "hi": {
+      "rows": 500,
+      "mean_words": 10.77,
+      "mean_chars": 55.786,
+      "vocabulary": 880,
+      "mean_latin_letter_share": 0.46597222437708813,
+      "latin_share_over_20_percent": 0.608,
+      "mixed_native_and_latin_share": 0.316,
+      "emoji_share": 0.06,
+      "hashtag_share": 0.012
+    }
+  },
+  "top_words": {
+    "Against": [
+      [
+        "की",
+        56
+      ],
+      [
+        "है।",
+        35
+      ],
+      [
+        "नहीं।",
+        29
+      ],
+      [
+        "hai",
+        26
+      ],
+      [
+        "पर",
+        23
+      ],
+      [
+        "है,",
+        22
+      ],
+      [
+        "ko",
+        21
+      ],
+      [
+        "के",
+        21
+      ],
+      [
+        "मुझे",
+        20
+      ],
+      [
+        "में",
+        20
+      ],
+      [
+        "ki",
+        19
+      ],
+      [
+        "का",
+        19
+      ],
+      [
+        "को",
+        18
+      ],
+      [
+        "कोई",
+        18
+      ],
+      [
+        "climate",
+        18
+      ]
+    ],
+    "Favour": [
+      [
+        "দূষণ",
+        58
+      ],
+      [
+        "পরিবেশ",
+        43
+      ],
+      [
+        "से",
+        34
+      ],
+      [
+        "है।",
+        33
+      ],
+      [
+        "के",
+        32
+      ],
+      [
+        "প্লাস্টিক",
+        29
+      ],
+      [
+        "को",
+        28
+      ],
+      [
+        "জলবায়ু",
+        28
+      ],
+      [
+        "रहे",
+        27
+      ],
+      [
+        "अब",
+        27
+      ],
+      [
+        "ও",
+        26
+      ],
+      [
+        "में",
+        24
+      ],
+      [
+        "रहा",
+        24
+      ],
+      [
+        "पर",
+        24
+      ],
+      [
+        "उत्सर्जन",
+        23
+      ]
+    ],
+    "None": [
+      [
+        "का",
+        42
+      ],
+      [
+        "की",
+        41
+      ],
+      [
+        "में",
+        34
+      ],
+      [
+        "पर",
+        31
+      ],
+      [
+        "ka",
+        28
+      ],
+      [
+        "आज",
+        27
+      ],
+      [
+        "है?",
+        22
+      ],
+      [
+        "দূষণ",
+        20
+      ],
+      [
+        "hai",
+        18
+      ],
+      [
+        "क्या",
+        17
+      ],
+      [
+        "के",
+        16
+      ],
+      [
+        "gaya",
+        14
+      ],
+      [
+        "পরিবেশ",
+        13
+      ],
+      [
+        "वाह,",
+        13
+      ],
+      [
+        "hai?",
+        13
+      ]
+    ]
+  }
+}

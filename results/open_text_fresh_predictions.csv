@@ -1,0 +1,31 @@
+text,label,language,source,original_prediction,open_text_prediction
+"बढ़ती गर्मी में मजदूरों का काम करना मुश्किल हो गया है, जलवायु संकट पर कार्रवाई चाहिए।",Favour,hi,synthetic-llm,Favour,Favour
+मुझे डर है कि प्रदूषण और बढ़ते तापमान से आने वाली पीढ़ियां सुरक्षित नहीं रहेंगी।,Favour,hi,synthetic-llm,Favour,Favour
+"धरती गर्म होने का दावा मीडिया की बनाई सनसनी है, मुझे इस पर यकीन नहीं।",Against,hi,synthetic-llm,Against,Against
+"किस बात का जलवायु संकट? मौसम अपना काम कर रहा है, हमें परेशान होने की जरूरत नहीं।",Against,hi,synthetic-llm,Against,Against
+क्या इस लेख में ग्लोबल वार्मिंग का कोई ग्राफ दिया गया है?,None,hi,synthetic-llm,None,Against
+दुकान शाम सात बजे बंद हो जाएगी।,None,hi,synthetic-llm,Favour,Against
+"জলবায়ুর এই পরিবর্তন মানুষের খাদ্য নিরাপত্তাকে হুমকির মুখে ফেলছে, এখনই পদক্ষেপ দরকার।",Favour,bn,synthetic-llm,Favour,Favour
+তাপপ্রবাহ থেকে শিশুদের বাঁচাতে দ্রুত ব্যবস্থা নিতে হবে।,Favour,bn,synthetic-llm,Favour,Favour
+"পৃথিবী গরম হচ্ছে বলে সংবাদমাধ্যম অকারণে আতঙ্ক তৈরি করছে, আমি বিশ্বাস করি না।",Against,bn,synthetic-llm,Favour,Against
+"আবহাওয়া নিজের নিয়মে চলছে, জলবায়ু নিয়ে দুশ্চিন্তা করার কিছু নেই।",Against,bn,synthetic-llm,Favour,Against
+এই নিবন্ধে বৈশ্বিক উষ্ণায়নের কোনো চিত্র আছে কি?,None,bn,synthetic-llm,Favour,Against
+দোকান সন্ধ্যা সাতটায় বন্ধ হবে।,None,bn,synthetic-llm,Favour,Favour
+"climate crisis ki wajah se drinking water bhi khatre mein hai, ab action lena chahiye",Favour,roman_hi,synthetic-llm,Favour,Favour
+"ye extreme heat bachchon ke liye dangerous hai, ignore karna galat hoga",Favour,roman_hi,synthetic-llm,Favour,Favour
+media ne warming ki afwah failayi hai mujhe yakeen nahi,Against,roman_hi,synthetic-llm,Against,Against
+weather apne hisab se chalta hai climate ki tension lene ka kya fayda,Against,roman_hi,synthetic-llm,Against,None
+is article mein global warming ka chart hai kya,None,roman_hi,synthetic-llm,None,Against
+shop sham saat baje close ho jayegi,None,roman_hi,synthetic-llm,None,Favour
+"climate crisis er jonno pani ar khabar bipode, taratari kaj chai",Favour,roman_bn,synthetic-llm,Against,Favour
+ei prochondo gorom e bachchader bachate bebostha nite hobe,Favour,roman_bn,synthetic-llm,Favour,Favour
+media warming niye mithya khobor choracche ami biswas kori na,Against,roman_bn,synthetic-llm,Against,Against
+abohawa nijer moto chole climate niye tension newar dorkar nei,Against,roman_bn,synthetic-llm,Against,Against
+ei article e global warming er chart ache ki,None,roman_bn,synthetic-llm,Against,Against
+dokan shondha saat tay bondho hobe,None,roman_bn,synthetic-llm,Favour,Against
+The climate crisis is putting our drinking water at risk; we should act before it gets worse.,Favour,en,synthetic-llm,Favour,Favour
+We owe children protection from dangerous heat and a destabilizing climate.,Favour,en,synthetic-llm,Favour,Favour
+The headlines about dangerous warming are sensationalist fiction.,Against,en,synthetic-llm,Favour,Against
+Weather follows its own cycles and there is no reason for climate alarm.,Against,en,synthetic-llm,Favour,Against
+Does this article include a chart about global warming?,None,en,synthetic-llm,None,Against
+The shop closes at seven this evening.,None,en,synthetic-llm,Favour,None

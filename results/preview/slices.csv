@@ -1,0 +1,10 @@
+slice,n,macro_f1,reliability
+negation,13,0.6666666666666666,low (<15)
+code_mixed,23,1.0,descriptive
+short_<=8_words,13,0.32,low (<15)
+long_>8_words,62,0.9789712986643933,descriptive
+language:hi,75,0.9730392156862745,descriptive
+style:Roman,20,1.0,descriptive
+style:Code-mixed,16,1.0,descriptive
+style:Devanagari,20,0.899074074074074,descriptive
+style:Sarcasm,19,1.0,descriptive

@@ -1,0 +1,12 @@
+{
+  "scope": "Additional synthetic challenge authored after model was fixed; small and not independently collected.",
+  "test_rows": 30,
+  "original": {
+    "accuracy": 0.6333333333333333,
+    "macro_f1": 0.626984126984127
+  },
+  "open_text": {
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5893550893550893
+  }
+}

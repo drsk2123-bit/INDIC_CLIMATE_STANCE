@@ -1,0 +1,17 @@
+{
+  "preview": false,
+  "selection": "native_none",
+  "cv_macro_f1": 0.8211628252149605,
+  "model_bytes": 608440,
+  "train_rows": 850,
+  "test_rows": 150,
+  "test_metrics": {
+    "macro_f1": 0.8001731601731601,
+    "accuracy": 0.8066666666666666,
+    "f1_Against": 0.9090909090909091,
+    "f1_Favour": 0.8342857142857143,
+    "f1_None": 0.6571428571428571,
+    "macro_f1_hi": 0.9465464309018752,
+    "macro_f1_bn": 0.2945681630729351
+  }
+}

@@ -1,0 +1,61 @@
+text,label,language,source,original_prediction,open_text_prediction
+"हर साल लू पहले से ज्यादा खतरनाक होती जा रही है, इसे रोकना होगा।",Favour,hi,synthetic-llm,Favour,Favour
+अगर उत्सर्जन ऐसे ही बढ़ता रहा तो हमारे पास रहने लायक जगह नहीं बचेगी।,Favour,hi,synthetic-llm,Favour,Favour
+यह कहना गलत है कि जलवायु परिवर्तन से कोई नुकसान नहीं होगा।,Favour,hi,synthetic-llm,Favour,Favour
+बेमौसम बारिश से परेशान किसानों के लिए अब ठोस कदम चाहिए।,Favour,hi,synthetic-llm,Favour,Favour
+"सर्दी तो अभी भी पड़ती है, ये धरती गर्म होने की बातें सिर्फ अफवाह हैं।",Against,hi,synthetic-llm,Against,Against
+"जलवायु पर करोड़ों खर्च करना बेकार है, कोई खतरा ही नहीं है।",Against,hi,synthetic-llm,Against,Against
+"मुझे तापमान में बदलाव से कोई चिंता नहीं, ये प्रकृति का सामान्य चक्र है।",Against,hi,synthetic-llm,Against,Against
+उत्सर्जन घटाने की मुहिम सिर्फ लोगों पर नियंत्रण करने का बहाना है।,Against,hi,synthetic-llm,Favour,Against
+मैं कल दोस्त के साथ फिल्म देखने जाऊंगा।,None,hi,synthetic-llm,Favour,None
+इस खबर में जलवायु परिवर्तन पर एक शोधपत्र का उल्लेख है।,None,hi,synthetic-llm,None,Favour
+आज रात का खाना तैयार है।,None,hi,synthetic-llm,None,None
+क्या तुम बता सकते हो ग्रीनहाउस गैसें कौन सी हैं?,None,hi,synthetic-llm,None,None
+"অস্বাভাবিক গরমে শ্রমিকদের জীবন ঝুঁকিতে, জলবায়ু নিয়ে দ্রুত পদক্ষেপ চাই।",Favour,bn,synthetic-llm,Favour,Favour
+জলবায়ু পরিবর্তনের ক্ষতি নেই বলাটা ভুল।,Favour,bn,synthetic-llm,Favour,Favour
+আরও বেশি গাছ লাগাতে হবে এবং কয়লার ব্যবহার বন্ধ করতে হবে।,Favour,bn,synthetic-llm,Favour,Favour
+বাড়িঘর ডুবে যাওয়ার আগেই উপকূলবাসীকে রক্ষার উদ্যোগ নিন।,Favour,bn,synthetic-llm,Favour,None
+তাপমাত্রা নিয়ে এই ভয় দেখানো আসলে ব্যবসা।,Against,bn,synthetic-llm,Favour,Against
+"জলবায়ুর জন্য এত টাকা খরচ করা অর্থহীন, কোনো বিপদ নেই।",Against,bn,synthetic-llm,Favour,Against
+মানুষের কাজের সঙ্গে উষ্ণায়নের কোনো সম্পর্ক নেই।,Against,bn,synthetic-llm,Favour,Against
+"শীত তো বেশ ভালোই পড়েছে, গ্লোবাল ওয়ার্মিং সব গুজব।",Against,bn,synthetic-llm,Favour,Against
+আগামী শুক্রবার বন্ধুর বিয়ে।,None,bn,synthetic-llm,Favour,None
+জলবায়ু গবেষণার একটি প্রতিবেদন প্রকাশিত হয়েছে।,None,bn,synthetic-llm,Favour,Favour
+আজ রাতের খাবার প্রস্তুত।,None,bn,synthetic-llm,Favour,None
+গ্রিনহাউস গ্যাস বলতে কী বোঝায়?,None,bn,synthetic-llm,None,Against
+"har saal heatwave aur khatarnak ho rahi hai, kuch karo",Favour,roman_hi,synthetic-llm,Favour,Favour
+climate change ko fake bolna bilkul galat hai,Favour,roman_hi,synthetic-llm,Against,Favour
+emissions abhi control nahi kiye toh future barbaad,Favour,roman_hi,synthetic-llm,Favour,Favour
+be mausam barish se farmers ko bachane ke liye action chahiye,Favour,roman_hi,synthetic-llm,Favour,Favour
+climate ke naam pe bas tax vasoolne ka bahana hai,Against,roman_hi,synthetic-llm,Against,Against
+"thand toh pad rahi hai, warming ki news sab afwah hai",Against,roman_hi,synthetic-llm,Against,Against
+carbon ka climate se koi lena dena nahi,Against,roman_hi,synthetic-llm,Against,Against
+"koi danger nahi hai, bas natural cycle chal raha hai",Against,roman_hi,synthetic-llm,Against,Against
+kal dost ki shaadi mein ja raha hu,None,roman_hi,synthetic-llm,None,None
+climate report publish hui hai aaj,None,roman_hi,synthetic-llm,None,None
+bhai dinner order kar le,None,roman_hi,synthetic-llm,Favour,None
+greenhouse gas kya hoti hai explain karo,None,roman_hi,synthetic-llm,None,None
+"proti bochor gorom aro bipodjonok hocche, action chai",Favour,roman_bn,synthetic-llm,Favour,Favour
+climate change fake bola thik na,Favour,roman_bn,synthetic-llm,Favour,Against
+carbon ekhoni na komale bhobisshot noshto,Favour,roman_bn,synthetic-llm,Against,Favour
+chashider bachate jalabayu niye kaj kora dorkar,Favour,roman_bn,synthetic-llm,Favour,Favour
+climate niye tax newar bahana chara kichu na,Against,roman_bn,synthetic-llm,Against,Against
+"sheet poreche, warming er khobor shob gujob",Against,roman_bn,synthetic-llm,Favour,Against
+carbon er sathe jalabayur kono somporko nei,Against,roman_bn,synthetic-llm,Favour,Against
+"eta natural cycle, kono bipod nei",Against,roman_bn,synthetic-llm,Against,Against
+kal bondhur biye ache,None,roman_bn,synthetic-llm,None,None
+aj climate research report ber hoyeche,None,roman_bn,synthetic-llm,Favour,None
+raat er khabar order koro,None,roman_bn,synthetic-llm,Favour,Against
+greenhouse gas ki bujhiye dao,None,roman_bn,synthetic-llm,Favour,Favour
+We should protect outdoor workers from worsening heat by tackling climate change.,Favour,en,synthetic-llm,Favour,Favour
+Dismissing the climate threat is dangerously shortsighted.,Favour,en,synthetic-llm,Favour,Against
+"If we keep burning coal at this rate, future generations will suffer.",Favour,en,synthetic-llm,Favour,Favour
+Farmers need real support as rainfall patterns shift.,Favour,en,synthetic-llm,Favour,Favour
+The whole climate agenda is an excuse to collect taxes.,Against,en,synthetic-llm,Favour,Against
+"There is no climate disaster coming, it is just a natural cycle.",Against,en,synthetic-llm,Favour,Against
+Snow this morning proves the warming panic is nonsense.,Against,en,synthetic-llm,Favour,Against
+Humans have nothing to do with changes in the climate.,Against,en,synthetic-llm,None,Against
+My friend is getting married next week.,None,en,synthetic-llm,Favour,Favour
+A new report about climate change was published today.,None,en,synthetic-llm,Favour,None
+Please order dinner for us.,None,en,synthetic-llm,None,Favour
+Could you explain what greenhouse gases are?,None,en,synthetic-llm,Favour,None
